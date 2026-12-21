@@ -19,3 +19,11 @@ SELECT COUNT(*) AS invalid_rows FROM Fact_Sales WHERE quantity <= 0 OR unit_pric
 -- V5: row counts per table
 SELECT 'Dim_Customer' t, COUNT(*) n FROM Dim_Customer UNION ALL SELECT 'Dim_Product', COUNT(*) FROM Dim_Product
 UNION ALL SELECT 'Dim_Store', COUNT(*) FROM Dim_Store UNION ALL SELECT 'Dim_Date', COUNT(*) FROM Dim_Date UNION ALL SELECT 'Fact_Sales', COUNT(*) FROM Fact_Sales;
+
+-- V6: revenue tie-out - sum of category revenue must equal total revenue (expect difference = 0)
+SELECT ROUND((SELECT SUM(net_sales) FROM Fact_Sales) - SUM(cat_rev), 2) AS revenue_difference
+FROM (SELECT SUM(f.net_sales) AS cat_rev FROM Fact_Sales f JOIN Dim_Product p ON p.product_key = f.product_key GROUP BY p.category) t;
+
+-- V7: every fact row must fall inside the Dim_Date calendar (expect 0)
+SELECT COUNT(*) AS facts_outside_calendar FROM Fact_Sales f
+WHERE f.date_key < (SELECT MIN(date_key) FROM Dim_Date) OR f.date_key > (SELECT MAX(date_key) FROM Dim_Date);
