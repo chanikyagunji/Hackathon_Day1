@@ -1,0 +1,201 @@
+customer_id,customer_name,email,city,state,registration_date,email_valid
+C0001,Arun Patel,arun.patel1@mail.com,Chennai,Tamil Nadu,2022-09-08,True
+C0002,Rahul Sharma,rahul.sharma2@mail.com,Mumbai,Maharashtra,2023-11-24,True
+C0003,Karthik Menon,karthik.menon3@mail.com,Delhi,Delhi,2023-03-09,True
+C0004,Arun Sharma,arun.sharma4@mail.com,Chennai,Tamil Nadu,2022-08-12,True
+C0005,Ajay Menon,ajay.menon5@mail.com,Mumbai,Maharashtra,2022-01-28,True
+C0006,Vikram Rao,vikram.rao6@mail.com,Delhi,Delhi,2023-03-06,True
+C0007,Naveen Menon,naveen.menon7@mail.com,Mumbai,Maharashtra,2022-10-12,True
+C0008,Sneha Singh,sneha.singh8@mail.com,Chennai,Tamil Nadu,2022-12-15,True
+C0009,Rahul Reddy,rahul.reddy9@mail.com,Bengaluru,Karnataka,2024-02-21,True
+C0010,Divya Sharma,divya.sharma10@mail.com,Bengaluru,Karnataka,2023-01-25,True
+C0011,Kavya Nair,kavya.nair11@mail.com,Chennai,Tamil Nadu,2023-09-11,True
+C0012,Priya Das,priya.das12@mail.com,Bengaluru,Karnataka,2023-07-04,True
+C0013,Manoj Sharma,manoj.sharma13@mail.com,Chennai,Tamil Nadu,2023-07-20,True
+C0014,Unknown,nisha.nair14@mail.com,Bengaluru,Karnataka,2023-08-15,True
+C0015,Karthik Kumar,karthik.kumar15@mail.com,Mumbai,Maharashtra,2023-11-09,True
+C0016,Meena Sharma,meena.sharma16@mail.com,Mumbai,Maharashtra,2024-05-25,True
+C0017,Divya Singh,divya.singh17@mail.com,Mumbai,Maharashtra,2022-10-12,True
+C0018,Kavya Iyer,kavya.iyer18@mail.com,Hyderabad,Telangana,2023-01-15,True
+C0019,Vikram Patel,vikram.patel19@mail.com,Bengaluru,Karnataka,2023-12-20,True
+C0020,Nisha Iyer,nisha.iyer20@mail.com,Chennai,Tamil Nadu,2023-07-01,True
+C0021,Sneha Das,sneha.das21@mail.com,Mumbai,Maharashtra,2023-01-24,True
+C0022,Swathi Reddy,swathi.reddy22@mail.com,Bengaluru,Karnataka,2023-12-03,True
+C0023,Priya Reddy,priya.reddy23@mail.com,Bengaluru,Karnataka,2024-04-21,True
+C0024,Rohit Singh,rohit.singh24@mail.com,Chennai,Tamil Nadu,2022-10-02,True
+C0025,Vikram Menon,vikram.menon25@mail.com,Chennai,Tamil Nadu,2024-06-16,True
+C0026,Vikram Das,vikram.das26@mail.com,Bengaluru,Maharashtra,2023-02-10,True
+C0027,Rahul Patel,rahul.patel27@mail.com,Unknown,Telangana,2022-05-23,True
+C0028,Swathi Rao,swathi.rao28@mail.com,Mumbai,Maharashtra,2022-09-27,True
+C0029,Lakshmi Menon,lakshmi.menon29@mail.com,Delhi,Delhi,2023-02-13,True
+C0030,Anita Iyer,anita.iyer30@mail.com,Bengaluru,Karnataka,2023-06-06,True
+C0031,Karthik Kumar,karthik.kumar31@mail.com,Delhi,Telangana,2024-05-31,True
+C0032,Rahul Iyer,rahul.iyer32@mail.com,Chennai,Tamil Nadu,2024-03-22,True
+C0033,Unknown,nisha.sharma33@mail.com,Hyderabad,Telangana,2023-01-30,True
+C0034,Nisha Das,nisha.das34@mail.com,Hyderabad,Telangana,2023-06-26,True
+C0035,Swathi Kumar,swathi.kumar35@mail.com,Bengaluru,Karnataka,2023-11-28,True
+C0036,Swathi Patel,swathi.patel36@mail.com,Chennai,Tamil Nadu,2024-02-27,True
+C0037,Divya Patel,divya.patel37@mail.com,Bengaluru,Karnataka,2023-03-22,True
+C0038,Naveen Kumar,naveen.kumar38@mail.com,Mumbai,Maharashtra,2024-01-10,True
+C0039,Ajay Iyer,ajay.iyer39@mail.com,Bengaluru,Karnataka,2023-06-04,True
+C0040,Meena Rao,meena.rao40@mail.com,Chennai,Tamil Nadu,2023-09-16,True
+C0041,Rahul Nair,rahul.nair41@mail.com,Mumbai,Maharashtra,2024-02-20,True
+C0042,Swathi Rao,swathi.rao42@mail.com,Mumbai,Maharashtra,2022-01-01,True
+C0043,Rohit Das,rohit.das43@mail.com,Delhi,Delhi,2022-01-20,True
+C0044,Kavya Patel,kavya.patel44@mail.com,Chennai,Tamil Nadu,2022-09-03,True
+C0045,Anita Menon,anita.menon45@mail.com,Chennai,Tamil Nadu,2022-03-22,True
+C0046,Pooja Sharma,pooja.sharma46@mail.com,Chennai,Tamil Nadu,2024-02-18,True
+C0047,Rahul Iyer,rahul.iyer47@mail.com,Delhi,Delhi,2023-11-07,True
+C0048,Swathi Iyer,swathi.iyer48@mail.com,Hyderabad,Telangana,2022-09-29,True
+C0049,Nisha Singh,nisha.singh49@mail.com,Delhi,Delhi,2022-08-05,True
+C0050,Vikram Patel,vikram.patel50@mail.com,Hyderabad,Tamil Nadu,2023-02-13,True
+C0051,Naveen Rao,naveen.rao51@mail.com,Bengaluru,Karnataka,2023-04-08,True
+C0052,Anita Reddy,anita.reddy52@mail.com,Chennai,Tamil Nadu,2022-03-07,True
+C0053,Arun Menon,arun.menon53@mail.com,Bengaluru,Karnataka,2023-07-22,True
+C0054,Deepak Reddy,deepak.reddy54@mail.com,Mumbai,Maharashtra,2022-01-08,True
+C0055,Priya Reddy,priya.reddy55@mail.com,Chennai,Tamil Nadu,2022-03-11,True
+C0056,Rohit Sharma,rohit.sharma56@mail.com,Bengaluru,Tamil Nadu,2023-06-11,True
+C0057,Suresh Das,suresh.das57@mail.com,Mumbai,Maharashtra,2022-08-08,True
+C0058,Rahul Menon,rahul.menon58@mail.com,Delhi,Delhi,2023-08-14,True
+C0059,Anita Das,anita.das59@mail.com,Hyderabad,Tamil Nadu,2024-04-06,True
+C0060,Vikram Sharma,vikram.sharma60@mail.com,Hyderabad,Telangana,2022-04-10,True
+C0061,Kavya Singh,kavya.singh61@mail.com,Hyderabad,Telangana,2023-02-25,True
+C0062,Priya Sharma,priya.sharma62@mail.com,Hyderabad,Telangana,2022-03-04,True
+C0063,Rohit Sharma,rohit.sharma63@mail.com,Hyderabad,Telangana,2022-09-12,True
+C0064,Vikram Rao,vikram.rao64@mail.com,Mumbai,Maharashtra,2023-04-05,True
+C0065,Lakshmi Iyer,lakshmi.iyer65@mail.com,Mumbai,Maharashtra,2022-10-13,True
+C0066,Anita Sharma,anita.sharma66@mail.com,Hyderabad,Telangana,2023-03-30,True
+C0067,Divya Kumar,divya.kumar67@mail.com,Delhi,Delhi,2023-10-30,True
+C0068,Arun Sharma,arun.sharma68@mail.com,Delhi,Delhi,2024-02-11,True
+C0069,Sneha Singh,sneha.singh69@mail.com,Mumbai,Maharashtra,2023-05-13,True
+C0070,Vikram Singh,vikram.singh70@mail.com,Hyderabad,Telangana,2022-03-02,True
+C0071,Manoj Kumar,manoj.kumar71@mail.com,Mumbai,Maharashtra,2023-02-04,True
+C0072,Naveen Patel,naveen.patel72@mail.com,Bengaluru,Karnataka,2023-03-10,True
+C0073,Pooja Iyer,pooja.iyer73@mail.com,Delhi,Delhi,2022-07-14,True
+C0074,Vikram Kumar,vikram.kumar74@mail.com,Bengaluru,Karnataka,2023-08-17,True
+C0075,Unknown,priya.nair75@mail.com,Delhi,Delhi,2022-02-28,True
+C0076,Deepak Das,deepak.das76@mail.com,Chennai,Karnataka,2023-05-30,True
+C0077,Sneha Kumar,sneha.kumar77@mail.com,Delhi,Delhi,2023-06-05,True
+C0078,Sneha Sharma,sneha.sharma78@mail.com,Chennai,Tamil Nadu,2023-09-02,True
+C0079,Anita Singh,anita.singh79@mail.com,Chennai,Tamil Nadu,2022-05-03,True
+C0080,Anita Menon,anita.menon80@mail.com,Delhi,Delhi,2023-09-01,True
+C0081,Nisha Sharma,nisha.sharma81@mail.com,Chennai,Tamil Nadu,2023-03-06,True
+C0082,Deepak Rao,deepak.rao82@mail.com,Delhi,Delhi,2022-11-20,True
+C0083,Vikram Nair,vikram.nair83@mail.com,Bengaluru,Karnataka,2022-09-02,True
+C0084,Manoj Iyer,manoj.iyer84@mail.com,Bengaluru,Karnataka,2023-11-19,True
+C0085,Naveen Nair,naveen.nair85@mail.com,Bengaluru,Karnataka,2024-02-09,True
+C0086,Arun Das,arun.das86@mail.com,Chennai,Tamil Nadu,2023-09-29,True
+C0087,Divya Sharma,divya.sharma87@mail.com,Delhi,Delhi,2023-07-05,True
+C0088,Ajay Patel,ajay.patel88@mail.com,Mumbai,Maharashtra,2022-05-16,True
+C0089,Karthik Reddy,,Bengaluru,Karnataka,2023-01-14,False
+C0090,Sneha Das,sneha.das90@mail.com,Bengaluru,Karnataka,2024-05-03,True
+C0091,Meena Menon,meena.menon91@mail.com,Delhi,Delhi,2024-04-06,True
+C0092,Arun Rao,arun.rao92@mail.com,Delhi,Delhi,2022-11-03,True
+C0093,Rahul Patel,rahul.patel93@mail.com,Chennai,Maharashtra,2022-04-29,True
+C0094,Swathi Iyer,swathi.iyer94@mail.com,Chennai,Tamil Nadu,2022-10-06,True
+C0095,Nisha Reddy,,Bengaluru,Karnataka,2024-01-05,False
+C0096,Vikram Patel,vikram.patel96@mail.com,Bengaluru,Karnataka,2023-06-02,True
+C0097,Suresh Kumar,suresh.kumar97@mail.com,Hyderabad,Telangana,2022-04-05,True
+C0098,Suresh Kumar,suresh.kumar98@mail.com,Hyderabad,Telangana,2022-01-04,True
+C0099,Rahul Patel,rahul.patel99@mail.com,Bengaluru,Karnataka,2022-06-15,True
+C0100,Swathi Singh,swathi.singh100@mail.com,Hyderabad,Telangana,2023-07-29,True
+C0101,Divya Sharma,divya.sharma101@mail.com,Chennai,Tamil Nadu,2023-12-09,True
+C0102,Swathi Kumar,swathi.kumar102@mail.com,Mumbai,Maharashtra,2024-05-04,True
+C0103,Deepak Rao,deepak.rao103@mail.com,Bengaluru,Karnataka,2022-06-01,True
+C0104,Rahul Kumar,rahul.kumar104@mail.com,Hyderabad,Telangana,2022-11-12,True
+C0105,Priya Nair,priya.nair105@mail.com,Bengaluru,Karnataka,2022-08-04,True
+C0106,Divya Nair,divya.nair106@mail.com,Mumbai,Maharashtra,2024-03-09,True
+C0107,Lakshmi Menon,lakshmi.menon107@mail.com,Delhi,Delhi,2024-02-07,True
+C0108,Anita Iyer,anita.iyer108@mail.com,Mumbai,Maharashtra,2024-03-30,True
+C0109,Lakshmi Kumar,,Mumbai,Maharashtra,2022-07-03,False
+C0110,Lakshmi Reddy,lakshmi.reddy110@mail.com,Bengaluru,Karnataka,2022-10-01,True
+C0111,Divya Singh,divya.singh111@mail.com,Mumbai,Maharashtra,2024-06-12,True
+C0112,Pooja Reddy,pooja.reddy112@mail.com,Chennai,Tamil Nadu,2022-07-24,True
+C0113,Kavya Patel,kavya.patel113@mail.com,Hyderabad,Telangana,2024-04-20,True
+C0114,Anita Kumar,anita.kumar114@mail.com,Mumbai,Maharashtra,2023-11-07,True
+C0115,Manoj Nair,manoj.nair115@mail.com,Mumbai,Maharashtra,2022-10-13,True
+C0116,Suresh Nair,suresh.nair116@mail.com,Chennai,Tamil Nadu,2023-10-19,True
+C0117,Manoj Rao,manoj.rao117@mail.com,Delhi,Delhi,2022-12-06,True
+C0118,Divya Patel,divya.patel118@mail.com,Chennai,Tamil Nadu,2022-07-02,True
+C0119,Suresh Kumar,suresh.kumar119@mail.com,Delhi,Delhi,2022-04-22,True
+C0120,Lakshmi Nair,lakshmi.nair120@mail.com,Delhi,Delhi,2024-01-17,True
+C0121,Lakshmi Menon,lakshmi.menon121@mail.com,Bengaluru,Karnataka,2023-06-08,True
+C0122,Manoj Menon,alt.manoj.menon122@mail.com,Chennai,Tamil Nadu,2023-12-01,True
+C0123,Priya Singh,priya.singh123@mail.com,Bengaluru,Karnataka,2022-01-02,True
+C0124,Swathi Reddy,swathi.reddy124@mail.com,Delhi,Delhi,2023-01-08,True
+C0125,Karthik Nair,karthik.nair125@mail.com,Hyderabad,Telangana,2023-10-01,True
+C0126,Divya Patel,divya.patel126@mail.com,Unknown,Karnataka,2023-06-04,True
+C0127,Lakshmi Nair,lakshmi.nair127@mail.com,Bengaluru,Karnataka,2023-02-17,True
+C0128,Swathi Iyer,swathi.iyer128@mail.com,Bengaluru,Karnataka,2022-07-16,True
+C0129,Manoj Iyer,manoj.iyer129@mail.com,Hyderabad,Telangana,2023-09-23,True
+C0130,Meena Singh,meena.singh130@mail.com,Delhi,Delhi,2023-07-16,True
+C0131,Meena Patel,meena.patel131@mail.com,Chennai,Tamil Nadu,2022-08-04,True
+C0132,Deepak Menon,deepak.menon132@mail.com,Hyderabad,Telangana,2023-11-02,True
+C0133,Naveen Das,naveen.das133@mail.com,Bengaluru,Karnataka,2023-03-29,True
+C0134,Ajay Das,ajay.das134@mail.com,Mumbai,Maharashtra,2024-03-23,True
+C0135,Karthik Patel,karthik.patel135@mail.com,Mumbai,Maharashtra,2023-06-12,True
+C0136,Rohit Sharma,,Delhi,Delhi,2024-04-18,False
+C0137,Meena Reddy,meena.reddy137@mail.com,Mumbai,Maharashtra,2024-04-05,True
+C0138,Rahul Kumar,rahul.kumar138@mail.com,Bengaluru,Maharashtra,2022-02-17,True
+C0139,Pooja Menon,pooja.menon139@mail.com,Mumbai,Maharashtra,2024-05-20,True
+C0140,Naveen Singh,naveen.singh140@mail.com,Chennai,Tamil Nadu,2023-10-07,True
+C0141,Vikram Singh,,Delhi,Delhi,2023-05-22,False
+C0142,Unknown,,Hyderabad,Telangana,2023-11-03,False
+C0143,Divya Singh,divya.singh143@mail.com,Chennai,Tamil Nadu,2022-08-13,True
+C0144,Ajay Das,ajay.das144@mail.com,Mumbai,Maharashtra,2022-02-21,True
+C0145,Anita Sharma,anita.sharma145@mail.com,Delhi,Delhi,2023-04-13,True
+C0146,Naveen Rao,naveen.rao146@mail.com,Mumbai,Maharashtra,2023-07-27,True
+C0147,Rohit Das,rohit.das147@mail.com,Delhi,Delhi,2023-09-20,True
+C0148,Lakshmi Rao,lakshmi.rao148@mail.com,Delhi,Delhi,2023-04-02,True
+C0149,Pooja Das,,Mumbai,Maharashtra,2022-09-23,False
+C0150,Suresh Rao,suresh.rao150@mail.com,Mumbai,Maharashtra,2023-05-12,True
+C0151,Suresh Das,suresh.das151@mail.com,Mumbai,Maharashtra,2022-03-21,True
+C0152,Anita Patel,anita.patel152@mail.com,Bengaluru,Karnataka,2022-12-10,True
+C0153,Swathi Sharma,swathi.sharma153@mail.com,Bengaluru,Karnataka,2022-05-22,True
+C0154,Anita Singh,anita.singh154@mail.com,Mumbai,Maharashtra,2023-12-12,True
+C0155,Vikram Sharma,vikram.sharma155@mail.com,Mumbai,Maharashtra,2023-03-01,True
+C0156,Rohit Rao,rohit.rao156@mail.com,Hyderabad,Telangana,2023-04-23,True
+C0157,Priya Reddy,priya.reddy157@mail.com,Hyderabad,Telangana,2024-05-02,True
+C0158,Manoj Menon,manoj.menon158@mail.com,Hyderabad,Telangana,2023-12-14,True
+C0159,Deepak Singh,deepak.singh159@mail.com,Chennai,Tamil Nadu,2023-05-04,True
+C0160,Kavya Patel,kavya.patel160@mail.com,Chennai,Tamil Nadu,2024-02-11,True
+C0161,Lakshmi Rao,lakshmi.rao161@mail.com,Hyderabad,Telangana,2024-02-05,True
+C0162,Nisha Reddy,nisha.reddy162@mail.com,Delhi,Delhi,2023-05-15,True
+C0163,Suresh Singh,suresh.singh163@mail.com,Mumbai,Maharashtra,2023-05-13,True
+C0164,Manoj Nair,manoj.nair164@mail.com,Unknown,Tamil Nadu,2023-11-16,True
+C0165,Sneha Das,sneha.das165@mail.com,Hyderabad,Telangana,2022-05-11,True
+C0166,Swathi Kumar,swathi.kumar166@mail.com,Delhi,Delhi,2023-02-08,True
+C0167,Deepak Kumar,deepak.kumar167@mail.com,Delhi,Delhi,2022-03-27,True
+C0168,Rahul Das,rahul.das168@mail.com,Hyderabad,Telangana,2022-07-06,True
+C0169,Suresh Singh,suresh.singh169@mail.com,Chennai,Tamil Nadu,2022-12-02,True
+C0170,Naveen Nair,,Mumbai,Maharashtra,2022-12-12,False
+C0171,Suresh Singh,suresh.singh171@mail.com,Hyderabad,Telangana,2022-09-16,True
+C0172,Pooja Kumar,pooja.kumar172@mail.com,Chennai,Tamil Nadu,2024-02-07,True
+C0173,Priya Nair,priya.nair173@mail.com,Delhi,Delhi,2022-08-18,True
+C0174,Priya Kumar,priya.kumar174@mail.com,Chennai,Tamil Nadu,2022-09-11,True
+C0175,Arun Menon,arun.menon175@mail.com,Mumbai,Maharashtra,2022-06-06,True
+C0176,Rahul Das,rahul.das176@mail.com,Mumbai,Maharashtra,2023-11-17,True
+C0177,Deepak Reddy,deepak.reddy177@mail.com,Hyderabad,Tamil Nadu,2023-04-22,True
+C0178,Kavya Iyer,kavya.iyer178@mail.com,Bengaluru,Karnataka,2023-09-13,True
+C0179,Unknown,divya.iyer179@mail.com,Delhi,Delhi,2022-11-15,True
+C0180,Deepak Kumar,deepak.kumar180@mail.com,Chennai,Tamil Nadu,2022-11-16,True
+C0181,Manoj Singh,manoj.singh181@mail.com,Delhi,Delhi,2024-01-03,True
+C0182,Karthik Menon,karthik.menon182@mail.com,Mumbai,Maharashtra,2023-12-09,True
+C0183,Divya Patel,alt.divya.patel183@mail.com,Mumbai,Maharashtra,2023-12-01,True
+C0184,Divya Menon,divya.menon184@mail.com,Delhi,Delhi,2024-03-12,True
+C0185,Kavya Rao,kavya.rao185@mail.com,Chennai,Tamil Nadu,2023-03-15,True
+C0186,Karthik Rao,karthik.rao186@mail.com,Bengaluru,Karnataka,2023-10-26,True
+C0187,Arun Singh,arun.singh187@mail.com,Bengaluru,Karnataka,2024-04-22,True
+C0188,Divya Singh,divya.singh188@mail.com,Hyderabad,Telangana,2023-01-06,True
+C0189,Rahul Singh,rahul.singh189@mail.com,Hyderabad,Telangana,2022-06-30,True
+C0190,Suresh Menon,suresh.menon190@mail.com,Delhi,Delhi,2024-04-07,True
+C0191,Pooja Das,,Mumbai,Delhi,2023-03-23,False
+C0192,Suresh Nair,suresh.nair192@mail.com,Delhi,Delhi,2024-05-22,True
+C0193,Karthik Patel,karthik.patel193@mail.com,Unknown,Maharashtra,2023-04-07,True
+C0194,Naveen Menon,naveen.menon194@mail.com,Mumbai,Maharashtra,2023-09-17,True
+C0195,Rohit Kumar,rohit.kumar195@mail.com,Hyderabad,Telangana,2023-05-22,True
+C0196,Sneha Das,sneha.das196@mail.com,Delhi,Karnataka,2022-08-06,True
+C0197,Suresh Nair,suresh.nair197@mail.com,Bengaluru,Karnataka,2022-10-14,True
+C0198,Suresh Rao,suresh.rao198@mail.com,Delhi,Delhi,2022-01-11,True
+C0199,Vikram Sharma,vikram.sharma199@mail.com,Delhi,Delhi,2022-09-05,True
+C0200,Pooja Rao,pooja.rao200@mail.com,Hyderabad,Telangana,2024-02-16,True

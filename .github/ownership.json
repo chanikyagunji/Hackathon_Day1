@@ -1,0 +1,19 @@
+{
+  "_help": "Replace the GITHUB_USERNAME_* values with each person's real GitHub username. Paths ending in / mean the whole folder.",
+  "admins": ["PavanReddy00110"],
+  "members": {
+    "1": {"name": "Member 1 - Data cleaning (Tasks 1-2)", "github": "Palani007-BTECHN", "paths": [
+      "scripts/00_generate_data.py", "scripts/01_profile.py", "scripts/02_clean.py", "scripts/common.py",
+      "data/raw/", "data/clean/", "reports/data_profiling_report.md", "requirements.txt", "docs/answers/Member1_Data_Cleaning.md"]},
+    "2": {"name": "Member 2 - Warehouse design and load (Tasks 3-4)", "github": "PavanReddy00110", "paths": [
+      "sql/01_create_schema.sql", "sql/01_create_schema_sqlite_test.sql", "scripts/03_load_dwh.py", "scripts/07_diagrams.py",
+      "docs/architecture_diagram.png", "docs/star_schema_diagram.png", "docs/answers/Member2_Warehouse_Design_Load.md"]},
+    "3": {"name": "Member 3 - SQL analysis and validation (Tasks 5-6)", "github": "chanikyagunji", "paths": [
+      "sql/02_business_analysis.sql", "sql/03_validation_queries.sql", "scripts/04_run_sql.py", "scripts/05_validate.py",
+      "reports/query_results/", "reports/sql_results.xlsx", "reports/data_quality_report.md", "docs/answers/Member3_SQL_Validation.md"]},
+    "4": {"name": "Member 4 - Dashboard, docs, run scripts (Task 7)", "github": "balaramk1604", "paths": [
+      "scripts/06_dashboard.py", "reports/Retail_Sales_Dashboard.xlsx", "reports/dashboard_preview.png", "docs/PowerBI_Guide.md",
+      "README.md", "run_all.bat", "run_all.sh", "docs/answers/Member4_Reporting_Ops.md", "docs/TEAM_TASKS.md"]}
+  },
+  "shared_everyone_may_edit": []
+}

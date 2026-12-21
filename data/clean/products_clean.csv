@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,supplier_name
+P001,Electronics Item 1,Electronics,35163.35,Supplier 5
+P002,Electronics Item 2,Electronics,12804.89,Supplier 4
+P003,Electronics Item 3,Electronics,18737.81,Supplier 2
+P004,Electronics Item 4,Electronics,38688.91,Supplier 3
+P005,Electronics Item 5,Electronics,37760.42,Supplier 4
+P006,Electronics Item 6,Electronics,6335.31,Supplier 1
+P007,Electronics Item 7,Electronics,17226.88,Supplier 1
+P008,Electronics Item 8,Electronics,23926.8,Supplier 6
+P009,Groceries Item 1,Groceries,45.73,Supplier 2
+P010,Groceries Item 2,Groceries,409.35,Supplier 3
+P011,Groceries Item 3,Groceries,60.89,Supplier 2
+P012,Groceries Item 4,Groceries,76.86,Supplier 4
+P013,Groceries Item 5,Groceries,311.03,Supplier 5
+P014,Groceries Item 6,Groceries,128.33,Supplier 5
+P015,Groceries Item 7,Groceries,202.58,Supplier 4
+P016,Groceries Item 8,Groceries,162.73,Supplier 5
+P017,Clothing Item 1,Clothing,3963.12,Supplier 3
+P018,Clothing Item 2,Clothing,2403.93,Unknown
+P019,Clothing Item 3,Clothing,2555.63,Supplier 6
+P020,Clothing Item 4,Clothing,667.16,Unknown
+P021,Clothing Item 5,Clothing,2614.41,Supplier 3
+P022,Clothing Item 6,Clothing,2743.58,Supplier 2
+P023,Clothing Item 7,Clothing,1187.5,Supplier 5
+P024,Clothing Item 8,Clothing,577.74,Supplier 1
+P025,Home Item 1,Home & Kitchen,2539.83,Supplier 6
+P026,Home Item 2,Home & Kitchen,3623.8,Unknown
+P027,Home Item 3,Home & Kitchen,340.94,Supplier 3
+P028,Home Item 4,Home & Kitchen,4285.69,Supplier 6
+P029,Home Item 5,Home & Kitchen,5178.7,Supplier 1
+P030,Home Item 6,Home & Kitchen,4171.2,Supplier 3
+P031,Home Item 7,Home & Kitchen,4758.79,Supplier 6
+P032,Home Item 8,Home & Kitchen,3600.27,Supplier 2
+P033,Sports Item 1,Uncategorized,3516.08,Supplier 5
+P034,Sports Item 2,Sports,1953.51,Supplier 2
+P035,Sports Item 3,Uncategorized,7285.61,Supplier 2
+P036,Sports Item 4,Sports,757.0,Supplier 2
+P037,Sports Item 5,Sports,6382.5,Supplier 5
+P038,Sports Item 6,Sports,6041.87,Supplier 5
+P039,Sports Item 7,Sports,7385.3,Supplier 4
+P040,Sports Item 8,Sports,1169.96,Supplier 6

@@ -1,0 +1,37 @@
+{
+  "raw_rows": {
+    "customers": 215,
+    "products": 41,
+    "stores": 5,
+    "sales": 5060
+  },
+  "customers": {
+    "duplicates_removed": 15,
+    "invalid_emails_blanked": 9,
+    "final": 200
+  },
+  "products": {
+    "final": 40
+  },
+  "stores": {
+    "final": 5
+  },
+  "sales": {
+    "raw": 5060,
+    "exact_duplicates": 59,
+    "rejected_invalid": 295,
+    "clean_loaded": 4706,
+    "price_imputed_from_master": 40,
+    "reject_reasons": {
+      "invalid quantity (missing, non-numeric or <= 0)": 110,
+      "exact duplicate line": 59,
+      "invalid discount (negative or above gross amount)": 50,
+      "invalid unit_price (missing or <= 0)": 50,
+      "missing customer_id": 20,
+      "product_id not in product master": 20,
+      "customer_id not in customer master": 20,
+      "store_id not in store master": 15,
+      "invalid or missing transaction_date": 10
+    }
+  }
+}

@@ -1,0 +1,12 @@
+name: Check file ownership
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  ownership:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Only assigned files changed?
+        run: python3 tools/check_ownership.py --user "${{ github.event.pull_request.user.login }}" --base "origin/${{ github.base_ref }}" --head "${{ github.event.pull_request.head.sha }}"

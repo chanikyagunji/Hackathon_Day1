@@ -1,0 +1,7 @@
+#!/bin/sh
+# Local guard (can be bypassed with --no-verify, so GitHub also checks)
+M=$(git config retail.member)
+[ -z "$M" ] && { echo "Run: python tools/setup_member.py <1-4>"; exit 1; }
+git fetch origin main -q 2>/dev/null
+PY=$(command -v python3 || command -v python)
+$PY tools/check_ownership.py --member "$M" --base origin/main
